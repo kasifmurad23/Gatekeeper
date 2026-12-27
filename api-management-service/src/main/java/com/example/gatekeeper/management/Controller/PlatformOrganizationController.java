@@ -1,6 +1,4 @@
 package com.example.gatekeeper.management.Controller;
-
-
 import com.example.gatekeeper.management.Service.OrganizationService;
 import com.example.gatekeeper.management.dto.requestdto.OrganizationRequest;
 import com.example.gatekeeper.management.dto.requestdto.OrganizationStatusRequest;
@@ -23,7 +21,6 @@ public class PlatformOrganizationController {
     public PlatformOrganizationController(OrganizationService organizationService) {
         this.organizationService = organizationService;
     }
-
 
 
     @PostMapping
